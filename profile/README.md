@@ -8,7 +8,4 @@
 
 
 
-<img width="1410" height="495" alt="Screenshot 2026-11-21 at 9 22 40 PM" src="https://github.com/user-attachments/assets/92459e7c-939b-40d3-9023-1f3450aa828b" />
-
-<img width="1405" height="510" alt="Screenshot 2026-11-21 at 9 22 54 PM" src="https://github.com/user-attachments/assets/8891287b-f94a-428b-8cd7-8086c2bd17ed" />
-
+<img width="1620" height="1398" alt="ARC Team-ns3d-view" src="https://github.com/user-attachments/assets/7232d74e-dc7c-41bc-8cee-58f2bd749830" />
